@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+:root {
+  --bg-ivory: #F6F4EF;
+  --bg-alabaster: #FDFCF9;
+  --bg-stone: #EAE6DD;
+  --bg-charcoal: #141413;
+  --bg-graphite: #1E1E1C;
+  --ink-primary: #141413;
+  --ink-muted: #5C5953;
+  --ink-light: #F6F4EF;
+  --ink-light-muted: #B8B3A8;
+  --accent-cobalt: #1C3D6E;
+  --accent-cobalt-hover: #132A4D;
+  --accent-limestone: #D4C5A9;
+  --hairline-dark: rgba(20, 20, 19, 0.12);
+  --hairline-light: rgba(246, 244, 239, 0.14);
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bg-ivory);
+    color: var(--ink-primary);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono-tech {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--accent-cobalt);
+    outline-offset: 3px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth architectural image hover zoom */
+.arch-media-frame {
+  overflow: hidden;
+  background-color: var(--bg-stone);
+}
+
+.arch-media-frame img {
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.arch-card:hover .arch-media-frame img {
+  transform: scale(1.035);
+}
+
+/* Hairline editorial underline */
+.editorial-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.editorial-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.editorial-link:hover::after,
+.editorial-link:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .arch-media-frame img,
+  .editorial-link::after,
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

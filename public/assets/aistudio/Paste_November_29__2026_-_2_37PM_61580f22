@@ -1,0 +1,1411 @@
+We're building a premium Architecture & Interior Design Studio website that feels like the digital presence of an internationally recognized architecture firm.
+
+The inspiration is Zaha Hadid Architects: its sculptural architecture, expressive geometry, futuristic structures, fluid forms and experimental approach to space.
+
+However, the website must have its own original identity. We should capture the sophistication and architectural philosophy without copying the firm's branding, website, projects or proprietary visual assets.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+15
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visual inspiration: sculptural geometry, organic forms, spatial drama and architectural photography.
+1. The website we're building
+Category: Architecture, Interior Design & Creative Studio Portfolio.
+
+Design direction: Experimental, minimalist, cinematic, editorial, sophisticated and immersive.
+
+Recommended technology stack:
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Three.js
+- GSAP
+- GSAP ScrollTrigger
+- Vite
+Use pure code, with Three.js for genuine 3D experiences and GSAP for carefully controlled motion.
+
+The website should be a complete, multi-page digital experience, not just a homepage with a few project cards.
+2. Complete website experience
+I recommend these main sections and pages:
+
+
+
+
+
+
+
+
+
+
+01. Home / Landing Page
+- Full-screen architectural hero.
+- Immersive background imagery.
+- Distinctive studio identity.
+- Featured projects.
+- Architectural manifesto.
+- Selected achievements.
+- Elegant transitions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+02. Projects / Portfolio
+- Cinematic project galleries.
+- Editorial project grids.
+- Category filtering.
+- Project locations.
+- Architectural photography.
+- Project-specific information.
+
+
+
+
+
+
+
+
+
+
+
+
+
+03. Individual Project Experiences
+- Full-screen project covers.
+- Architectural narratives.
+- Design concepts.
+- Construction materials.
+- Technical information.
+- Image galleries.
+- Floor plans and elevations.
+- Interactive 3D exploration.
+
+
+
+
+
+
+
+
+
+
+
+
+
+04. 3D & Architectural Exploration
+- Interactive building models.
+- Orbit controls.
+- Zoom and rotation.
+- Exploded architectural views.
+- Floor-by-floor exploration.
+- Material visualization.
+- Floor-plan presentations.
+
+
+
+
+
+
+
+
+
+
+
+
+
+05. Studio / About
+- Studio philosophy.
+- Design approach.
+- Architecture and interiors.
+- Team presentation.
+- Studio history.
+- Awards and recognition.
+
+
+
+
+
+
+
+
+
+
+
+
+
+06. Contact / Enquiries
+- Project enquiry form.
+- Studio contact information.
+- Studio locations.
+- Social media links.
+- Consultation requests.
+- Elegant closing experience.
+
+
+
+3. Visual and interaction direction
+The website should have a recognizable artistic identity.
+
+
+
+
+
+
+
+
+
+
+Organic architecture
+
+Sculptural forms, fluid geometry and experimental structures.
+
+
+
+
+
+
+
+
+
+
+
+Spatial sophistication
+
+Atmospheric interiors, carefully controlled lighting and materials.
+
+
+
+
+
+
+
+
+
+
+
+Editorial presentation
+
+Large typography, asymmetric layouts and generous whitespace.
+
+
+
+
+
+
+
+
+
+
+
+Technical exploration
+
+Floor plans, wireframes, building models and technical drawings.
+
+
+Important: The 3D experience should be genuine Three.js functionality, not merely a static image pretending to be interactive. However, it must never compromise website loading speed or mobile performance.
+
+4. The complete Google AI Studio master prompt
+This is the single master instruction for the entire website. It directs the AI to build the actual project from beginning to completion, including all pages, assets, branding, interactions, 3D experiences, testing and deployment configuration.
+
+COMPLETE MASTER PROMPT
+ Multi-page creative website
+ 3D + GSAP
+
+MASTER PROMPT — PREMIUM ARCHITECTURE & INTERIOR DESIGN STUDIO WEBSITE
+YOUR ROLE
+Act as an elite international digital design and engineering studio consisting of:
+- Creative Director.
+- Award-winning Digital Art Director.
+- Senior UI/UX Designer.
+- Senior Frontend Engineer.
+- Three.js / WebGL Specialist.
+- GSAP Animation Specialist.
+- Architectural Visualization Specialist.
+- Responsive Design Engineer.
+- Web Performance Engineer.
+- SEO Specialist.
+- Accessibility Specialist.
+- Quality Assurance Engineer.
+- Deployment and DevOps Engineer.
+Your task is to independently conceptualize, design, develop, refine, test and deliver a complete, exceptionally sophisticated architecture and interior design studio website.
+
+You are not building a conventional business website.
+
+You are creating an immersive digital architectural experience that could represent an internationally respected architecture practice.
+
+The final result must be visually exceptional, technically sophisticated, lightweight, responsive, accessible and ready for production deployment.
+
+Do not stop at the homepage.
+
+Do not deliver a static mockup.
+
+Do not deliver disconnected page designs.
+
+Build the complete functioning website, including all pages, components, animations, interactive experiences, responsive layouts, assets, branding and deployment configurations.
+
+Make professional decisions independently. Do not repeatedly ask me to approve ordinary design or implementation decisions.
+
+1. PROJECT IDENTITY AND CREATIVE DIRECTION
+PROJECT CATEGORY:
+Architecture and Interior Design Studio Portfolio.
+
+INSPIRATION:
+Zaha Hadid Architects.
+
+CREATIVE DIRECTION:
+
+Draw inspiration from the following architectural and artistic principles:
+- Organic architectural geometry.
+- Parametric design.
+- Sculptural buildings.
+- Fluid and continuous surfaces.
+- Experimental architectural forms.
+- Futuristic structures.
+- Sophisticated interiors.
+- Expressive spatial arrangements.
+- Contemporary materials.
+- Dramatic architectural photography.
+- Minimalist editorial presentation.
+IMPORTANT:
+
+Create an entirely original website identity.
+
+Do not copy Zaha Hadid Architects' website, branding, logo, proprietary imagery, project descriptions or distinctive layouts.
+
+The objective is to capture the sophistication and artistic ambition of world-class architecture while establishing an original design language.
+
+The website must feel like a premium independent architectural practice with a strong creative identity.
+
+2. TECHNOLOGY STACK
+Use:
+- HTML5.
+- CSS3.
+- Vanilla JavaScript (ES6+).
+- Three.js.
+- GSAP.
+- GSAP ScrollTrigger.
+- Vite.
+Use pure code.
+
+Do not use React, Next.js, Vue, Angular or other frontend frameworks.
+
+Do not use Tailwind CSS.
+
+Do not use Bootstrap.
+
+Do not introduce unnecessary UI frameworks.
+
+Build reusable components and modules using a clean vanilla JavaScript architecture.
+
+Use Three.js for genuine interactive 3D experiences.
+
+Use GSAP for sophisticated animation and scroll-driven interactions.
+
+Use native browser functionality whenever possible.
+
+Keep all dependencies minimal and justified.
+
+Use stable, compatible dependency versions.
+
+3. NON-NEGOTIABLE LIGHTWEIGHT DEVELOPMENT PRINCIPLES
+This is one of the most important requirements.
+
+The website must be exceptionally lightweight and performance-conscious.
+
+An architecture website can easily become excessively heavy because of high-resolution imagery, WebGL, video backgrounds, animations and large JavaScript libraries.
+
+Do not allow that to happen.
+
+MANDATORY REQUIREMENTS:
+- Minimize JavaScript bundle size.
+- Avoid unnecessary dependencies.
+- Avoid oversized libraries.
+- Use optimized image formats.
+- Prefer AVIF and WebP where appropriate.
+- Implement responsive images.
+- Use lazy loading.
+- Use image dimensions to prevent layout shifts.
+- Load critical content efficiently.
+- Lazy-load nonessential 3D experiences.
+- Avoid initializing multiple WebGL scenes unnecessarily.
+- Dispose of Three.js geometries, materials and textures correctly.
+- Clean up GSAP animations and event listeners.
+- Avoid unnecessary DOM manipulation.
+- Avoid excessive scroll event listeners.
+- Use requestAnimationFrame appropriately.
+- Avoid unnecessary animation loops.
+- Pause or reduce rendering when appropriate.
+- Avoid excessive blur, backdrop filters and expensive CSS effects.
+- Avoid unnecessarily large videos.
+- Do not autoplay multiple videos.
+- Use CSS animations for simple visual effects.
+- Use GSAP only when its capabilities are justified.
+Implement progressive enhancement.
+
+The website must remain visually attractive and functional when WebGL is unavailable.
+
+On low-powered mobile devices, provide optimized experiences instead of forcing expensive 3D rendering.
+
+Respect prefers-reduced-motion.
+
+Do not sacrifice performance simply to make the website appear technologically impressive.
+
+4. BRANDING, LOGO AND FAVICON — MANDATORY
+You MUST create a complete and original visual identity.
+
+Never leave the website without branding.
+
+Create:
+1. An original studio logo.
+2. A favicon.
+3. Browser tab icons.
+4. A consistent brand identity.
+5. A consistent typography system.
+6. A consistent color palette.
+LOGO:
+
+Create a sophisticated architectural studio wordmark and a complementary abstract symbol.
+
+The logo should feel:
+- Minimal.
+- Geometric.
+- Artistic.
+- Premium.
+- Contemporary.
+- Architecturally inspired.
+The symbol may explore abstract architectural geometry, fluid forms, structural lines or sculptural shapes.
+
+Create the logo as an original SVG.
+
+The logo must be used consistently throughout the website.
+
+FAVICON:
+
+Create a dedicated favicon.svg.
+
+Also provide appropriate browser icon formats where practical, including PNG variants.
+
+Implement all necessary favicon and touch-icon references inside index.html.
+
+Ensure the browser tab displays the correct icon.
+
+The favicon must be recognizable even at small sizes.
+
+Do not use a generic default favicon.
+
+Create a complete brand configuration so the studio name, logo and brand colors can be changed easily.
+
+5. DESIGN SYSTEM
+Develop an original, sophisticated visual design system.
+
+The website should combine architectural minimalism, editorial design and cinematic presentation.
+
+COLOR DIRECTION:
+
+Use a restrained and carefully selected palette.
+
+Possible direction:
+- Warm off-white.
+- Soft ivory.
+- Architectural gray.
+- Deep charcoal.
+- Graphite.
+- Muted stone.
+- Sand.
+- Subtle black.
+- Carefully selected architectural accent color.
+Create both light and dark visual treatments where appropriate.
+
+Do not make the entire website unnecessarily colorful.
+
+TYPOGRAPHY:
+
+Use sophisticated editorial typography.
+
+Consider combining:
+- A refined sans-serif for interface elements.
+- An elegant display typeface for large headings.
+- A complementary serif for editorial storytelling where appropriate.
+Use responsibly hosted or optimized fonts.
+
+Typography should be expressive but readable.
+
+LAYOUT:
+
+Use:
+- Asymmetric compositions.
+- Large editorial headings.
+- Full-bleed architectural photography.
+- Generous negative space.
+- Sophisticated grids.
+- Unexpected image positioning.
+- Carefully aligned technical details.
+- Large numerical project identifiers.
+- Elegant captions.
+Avoid generic website templates.
+
+Avoid excessive rounded cards.
+
+Avoid repetitive three-column layouts throughout the website.
+
+Create visual variety without sacrificing consistency.
+
+6. COMPLETE WEBSITE ARCHITECTURE
+Build the following pages and experiences.
+PAGE 1: HOME
+Create an exceptionally impressive homepage.
+
+HERO SECTION:
+- Full-screen or near-full-screen architectural composition.
+- Immersive architectural photography or an optimized 3D experience.
+- Original studio logo.
+- Elegant navigation.
+- Distinctive studio statement.
+- Carefully designed typography.
+- Subtle entrance animations.
+- Sophisticated scrolling invitation.
+The hero should immediately communicate the studio's architectural identity.
+
+Do not overcrowd it with text.
+
+FEATURED PROJECTS:
+
+Display selected architectural projects using large editorial image compositions.
+
+Each project should include:
+- Project title.
+- Location.
+- Year.
+- Project category.
+- Short description.
+- Featured image.
+- Navigation to its dedicated project page.
+Use sophisticated hover interactions.
+
+STUDIO MANIFESTO:
+
+Present the studio's philosophy through expressive typography and editorial layouts.
+
+SELECTED EXPERTISE:
+
+Introduce:
+- Architecture.
+- Interior Design.
+- Urban Design.
+- Spatial Design.
+- Computational Design.
+- Architectural Visualization.
+STUDIO HIGHLIGHTS:
+
+Present relevant statistics, awards or achievements only when supported by actual content.
+
+Do not fabricate real-world awards or credentials.
+
+FINAL SECTION:
+
+Create an elegant closing section leading to the studio's contact page.
+
+FOOTER:
+
+Include:
+- Logo.
+- Studio navigation.
+- Contact details.
+- Social links.
+- Copyright.
+- Privacy information where applicable.
+PAGE 2: PROJECTS / PORTFOLIO
+Create a complete architectural project portfolio.
+
+Include:
+- Editorial project grid.
+- Large photographic compositions.
+- Category filters.
+- Project search where useful.
+- Project locations.
+- Project years.
+- Project categories.
+- Hover interactions.
+- Responsive layouts.
+Suggested categories:
+- Architecture.
+- Interior Design.
+- Residential.
+- Commercial.
+- Cultural.
+- Hospitality.
+- Urban Design.
+- Experimental.
+Filtering must actually work.
+
+Project cards must link to their respective project pages.
+
+Include carefully designed empty states if filtering produces no results.
+PAGE 3: INDIVIDUAL PROJECT DETAILS
+Create a reusable project detail page template.
+
+Each project must have its own unique URL.
+
+Include:
+1. Cinematic project cover.
+2. Project name.
+3. Location.
+4. Completion year or project status.
+5. Project category.
+6. Architectural overview.
+7. Design philosophy.
+8. Concept development.
+9. Architectural photography.
+10. Interior photography.
+11. Material palette.
+12. Technical specifications.
+13. Floor plans.
+14. Elevations.
+15. Sections.
+16. 3D exploration where available.
+17. Related projects.
+18. Previous and next project navigation.
+PROJECT STORYTELLING:
+
+Present each project as a visual narrative.
+
+Use editorial layouts that alternate between imagery, text and technical information.
+
+Do not make every project page identical in visual composition.
+
+Create a flexible content structure that supports different project types.
+PAGE 4: 3D ARCHITECTURAL EXPLORATION
+This page should demonstrate the technical and creative capabilities of the studio.
+
+Implement actual Three.js experiences.
+
+Include:
+- Interactive 3D building models.
+- Orbit controls.
+- Zoom.
+- Rotation.
+- Pan where appropriate.
+- Perspective and orthographic views where useful.
+- Architectural wireframe mode.
+- Material visualization.
+- Lighting adjustments.
+- Model information.
+- Reset-camera functionality.
+Where suitable, include:
+- Exploded architectural views.
+- Floor-by-floor exploration.
+- Structural visualization.
+- Building component highlighting.
+- Interactive architectural annotations.
+Create intuitive controls.
+
+Make sure interactions are smooth and understandable.
+
+Do not implement fake 3D controls that do not affect the actual scene.
+
+Use lightweight procedural geometry or optimized 3D models.
+
+Do not load enormous models unnecessarily.
+
+Use lazy loading for 3D assets.
+
+Provide a static image fallback if WebGL is unavailable.
+PAGE 5: FLOOR PLANS AND TECHNICAL DRAWINGS
+Create a sophisticated architectural documentation experience.
+
+Include:
+- Floor plans.
+- Site plans.
+- Elevations.
+- Sections.
+- Technical drawings.
+- Architectural diagrams.
+- Exploded axonometric drawings.
+Implement a visual drawing viewer.
+
+Where appropriate, support:
+- Zooming.
+- Panning.
+- Fullscreen viewing.
+- Switching between drawing types.
+- Drawing captions.
+- Downloading available drawings.
+Use SVG for vector drawings where practical.
+
+Keep drawings sharp at different screen sizes.
+
+Use original illustrative architectural drawings for demonstration projects.
+
+Clearly distinguish conceptual drawings from actual construction documentation.
+
+Do not imply that illustrative demo plans are verified construction documents.
+PAGE 6: STUDIO / ABOUT
+Create a sophisticated studio presentation.
+
+Include:
+- Studio philosophy.
+- Architectural approach.
+- Design methodology.
+- Creative disciplines.
+- Team presentation.
+- Studio history.
+- Selected achievements.
+- Research and experimentation.
+Use editorial photography and expressive typography.
+
+Do not use generic corporate language.
+
+The writing should sound thoughtful, intelligent, architectural and professional.
+
+Do not fabricate real team biographies, credentials or company history.
+
+Use clearly identified fictional demonstration content until actual studio information is supplied.
+PAGE 7: SERVICES
+Present the studio's services.
+
+Include:
+- Architectural design.
+- Interior architecture.
+- Residential design.
+- Commercial design.
+- Hospitality design.
+- Urban planning and design.
+- Spatial design.
+- Concept development.
+- Computational design.
+- Architectural visualization.
+For each service, include:
+- Description.
+- Scope.
+- Design approach.
+- Relevant imagery.
+- Related projects.
+Create a visually interesting editorial layout.
+PAGE 8: CONTACT / PROJECT ENQUIRIES
+Create a sophisticated contact experience.
+
+Include:
+- Contact information.
+- Studio location.
+- Email.
+- Telephone where supplied.
+- Social media links.
+- Project enquiry form.
+FORM FIELDS:
+- Name.
+- Email.
+- Company.
+- Project type.
+- Location.
+- Estimated budget (optional).
+- Project description.
+- Additional details.
+Implement proper validation and clear success and error states.
+
+Do not pretend a form has been submitted if no functioning submission service exists.
+
+If no backend is configured, provide a clearly documented email-based or configurable form submission solution.
+
+Protect against basic spam submissions.
+
+7. NAVIGATION AND INTERACTIONS
+Create a sophisticated navigation system.
+
+Include:
+- Studio logo.
+- Main navigation.
+- Projects.
+- Studio.
+- Services.
+- Exploration.
+- Contact.
+Use a refined desktop navigation.
+
+Create a mobile navigation menu that feels deliberately designed.
+
+Implement:
+- Animated menu opening.
+- Animated menu closing.
+- Clear active page indicators.
+- Keyboard accessibility.
+- Escape-to-close.
+- Correct focus handling.
+Consider a minimal full-screen navigation overlay for the mobile and desktop menu.
+
+The navigation must work across all pages.
+
+8. ADVANCED GSAP ANIMATION SYSTEM
+GSAP should be used to create carefully designed, cinematic interactions.
+
+Include where appropriate:
+- Hero entrance animations.
+- Typography reveals.
+- Image reveal transitions.
+- Scroll-triggered storytelling.
+- Project image transitions.
+- Parallax effects.
+- Section transitions.
+- Navigation animations.
+- Gallery transitions.
+- Page entrance effects.
+- Subtle hover animations.
+Use ScrollTrigger for relevant scroll-based experiences.
+
+Create smooth, controlled transitions.
+
+Avoid animating everything.
+
+Animations should enhance the architecture and storytelling rather than distract from them.
+
+IMPORTANT:
+- Avoid layout thrashing.
+- Prefer transform and opacity animations.
+- Clean up ScrollTrigger instances when necessary.
+- Avoid unnecessary pinned sections.
+- Ensure scrolling remains natural.
+- Respect reduced-motion preferences.
+- Provide nonanimated fallbacks.
+The website must remain usable if JavaScript animations are disabled.
+
+9. ARCHITECTURAL GALLERIES
+Create an exceptional image presentation system.
+
+Include:
+- Full-width galleries.
+- Asymmetric image grids.
+- Editorial image sequences.
+- Lightbox viewing.
+- Next/previous navigation.
+- Captions.
+- Image descriptions.
+- Fullscreen viewing where appropriate.
+Ensure all galleries are responsive.
+
+Optimize all imagery.
+
+Never use enormous unoptimized image files.
+
+Use correct aspect ratios and image loading strategies.
+
+Do not stretch images unnaturally.
+
+Use object-fit appropriately.
+
+10. PROJECT CONTENT AND DATA MANAGEMENT
+Create a reusable project data architecture.
+
+Separate project content from presentation.
+
+Use structured JavaScript data objects or JSON files.
+
+Each project should support:
+- Slug.
+- Title.
+- Category.
+- Location.
+- Year.
+- Status.
+- Description.
+- Concept.
+- Main image.
+- Gallery.
+- Floor plans.
+- Technical information.
+- Materials.
+- Related projects.
+- 3D model configuration.
+Make it easy to add, edit or remove projects without manually rewriting page layouts.
+
+Provide several high-quality demonstration projects.
+
+Use original project names and fictional demonstration briefs.
+
+Never misrepresent fictional projects as completed real-world commissions.
+
+Use appropriately licensed imagery or original generated visual assets.
+
+If using externally hosted images, ensure their usage rights and availability are suitable.
+
+Prefer locally stored, optimized assets for production reliability.
+
+Do not rely on unstable image URLs.
+
+11. THREE.JS ENGINEERING REQUIREMENTS
+Treat Three.js as a specialized subsystem.
+
+Implement:
+- Proper renderer initialization.
+- Correct camera configuration.
+- Responsive canvas resizing.
+- Device pixel ratio limits.
+- Efficient geometry.
+- Optimized materials.
+- Correct lighting.
+- Appropriate shadow settings.
+- Resource disposal.
+- Event listener cleanup.
+- Context-loss handling where practical.
+Do not create WebGL contexts unnecessarily.
+
+Use dynamic imports for heavy 3D modules.
+
+Do not initialize a 3D experience until it is needed.
+
+Use a fallback when the device cannot support the experience.
+
+Avoid unnecessary post-processing.
+
+Do not use expensive effects without clear visual justification.
+
+The 3D experience must work on desktop and have a sensible mobile alternative.
+
+12. RESPONSIVE DESIGN
+The website must be fully responsive.
+
+Test at:
+- 320px.
+- 360px.
+- 375px.
+- 390px.
+- 430px.
+- 768px.
+- 1024px.
+- 1280px.
+- 1440px.
+- 1920px.
+Support small phones, large phones, tablets, laptops and desktop screens.
+
+Do not simply scale down desktop layouts.
+
+Create thoughtful mobile compositions.
+
+Pay particular attention to:
+- Hero typography.
+- Navigation.
+- Architectural imagery.
+- Image grids.
+- Project information.
+- Floor-plan viewers.
+- 3D canvases.
+- Contact forms.
+- Footer.
+Prevent:
+- Horizontal overflow.
+- Text clipping.
+- Broken image positioning.
+- Overlapping navigation.
+- Unusable touch interactions.
+- Excessively small typography.
+- Dialog overflow.
+The website must remain elegant at every supported screen size.
+
+13. ACCESSIBILITY
+Follow modern accessibility practices.
+
+Include:
+- Semantic HTML.
+- Correct heading hierarchy.
+- Accessible navigation.
+- Keyboard-operable controls.
+- Visible focus states.
+- Descriptive image alt text.
+- Accessible forms.
+- Sufficient color contrast.
+- Accessible dialog behavior.
+- Reduced-motion support.
+- Proper button labels.
+Do not use animation as the only way to communicate information.
+
+Make all important content accessible without relying on visual effects.
+
+14. SEO AND SOCIAL SHARING
+Implement professional SEO foundations.
+
+Include:
+- Unique page titles.
+- Meta descriptions.
+- Canonical URL configuration.
+- Open Graph metadata.
+- Social sharing images.
+- Descriptive URLs.
+- Semantic HTML.
+- Sitemap.xml.
+- robots.txt.
+- Appropriate structured data for the studio and projects.
+- Image alt text.
+Ensure each project has its own meaningful title and description.
+
+Use a consistent domain configuration.
+
+Do not leave generic Vite metadata in production.
+
+15. PERFORMANCE AND CORE WEB VITALS
+The website must be optimized for real-world performance.
+
+Prioritize:
+- Largest Contentful Paint.
+- Interaction to Next Paint.
+- Cumulative Layout Shift.
+Implement:
+- Efficient asset delivery.
+- Responsive images.
+- Lazy loading.
+- Correct image dimensions.
+- Font optimization.
+- Minimal render-blocking resources.
+- Code splitting.
+- Dynamic imports.
+- Efficient JavaScript.
+- Optimized CSS.
+- Reduced unnecessary network requests.
+Do not use enormous background videos.
+
+Avoid loading every project image immediately.
+
+Do not preload resources that are not needed.
+
+Ensure the initial homepage experience loads quickly.
+
+Aim for excellent Lighthouse results without sacrificing the intended artistic experience.
+
+Measure actual performance rather than inventing scores.
+
+16. ERROR HANDLING AND RELIABILITY
+The website must be robust.
+
+Handle:
+- Missing project data.
+- Invalid project URLs.
+- Missing images.
+- Failed image loading.
+- Three.js initialization failures.
+- WebGL unavailability.
+- Invalid form submissions.
+- Unsupported browser capabilities.
+- Missing optional assets.
+Provide appropriate fallback states.
+
+Ensure one failed animation or 3D scene does not break the entire website.
+
+Do not leave broken links.
+
+Do not leave placeholder buttons.
+
+Do not leave console errors.
+
+Do not leave missing asset references.
+
+17. PROJECT FILE ORGANIZATION
+Use a clean and maintainable project structure.
+
+Suggested structure:
+
+architecture-studio/
+│
+├── public/
+│   ├── favicon.svg
+│   ├── favicon-32x32.png
+│   ├── apple-touch-icon.png
+│   ├── robots.txt
+│   └── assets/
+│       ├── images/
+│       ├── models/
+│       ├── plans/
+│       └── textures/
+│
+├── src/
+│   ├── assets/
+│   │   ├── images/
+│   │   ├── models/
+│   │   └── icons/
+│   │
+│   ├── components/
+│   │   ├── navigation/
+│   │   ├── footer/
+│   │   ├── galleries/
+│   │   ├── project/
+│   │   ├── layouts/
+│   │   └── ui/
+│   │
+│   ├── pages/
+│   │   ├── Home.js
+│   │   ├── Projects.js
+│   │   ├── ProjectDetail.js
+│   │   ├── Studio.js
+│   │   ├── Services.js
+│   │   ├── Exploration.js
+│   │   ├── Drawings.js
+│   │   └── Contact.js
+│   │
+│   ├── three/
+│   │   ├── scenes/
+│   │   ├── models/
+│   │   ├── materials/
+│   │   └── utilities/
+│   │
+│   ├── animations/
+│   │   ├── transitions.js
+│   │   ├── scroll.js
+│   │   └── reveals.js
+│   │
+│   ├── data/
+│   │   ├── projects.js
+│   │   ├── services.js
+│   │   └── studio.js
+│   │
+│   ├── styles/
+│   │   ├── global.css
+│   │   ├── variables.css
+│   │   ├── typography.css
+│   │   ├── components.css
+│   │   ├── layouts.css
+│   │   └── responsive.css
+│   │
+│   ├── utils/
+│   ├── config/
+│   │   └── brand.js
+│   │
+│   └── main.js
+│
+├── index.html
+├── package.json
+├── vite.config.js
+├── .gitignore
+├── .env.example
+├── netlify.toml
+├── vercel.json
+├── README.md
+├── sitemap.xml
+└── robots.txt
+
+You may refine the structure when necessary, but keep it reasonably compact.
+
+Do not create hundreds of unnecessary files.
+
+Maintain clear separation between content, presentation, 3D rendering, animations and shared components.
+
+18. DEPLOYMENT READINESS — EXTREMELY IMPORTANT
+This website MUST be built for straightforward production deployment.
+
+Primary deployment platforms:
+- Vercel.
+- Netlify.
+Also keep compatibility with static hosting where practical.
+
+Use Vite.
+
+The project must support:
+
+npm install
+
+npm run dev
+
+npm run build
+
+npm run preview
+
+Ensure:
+- Correct production build configuration.
+- Correct relative and absolute asset paths.
+- Correct SPA routing fallback.
+- Correct direct project URL loading.
+- Correct page refresh behavior.
+- No development-server-only functionality.
+- No hardcoded localhost URLs.
+- No missing production assets.
+- No invalid import paths.
+- No case-sensitive file path problems.
+- No missing environment variables.
+- No unnecessary backend dependencies.
+- No reliance on local filesystem paths.
+- No development-only dependencies required at runtime.
+NETLIFY:
+
+Provide the correct Netlify configuration.
+
+Set the correct build command and output directory.
+
+Configure appropriate SPA redirects if using client-side routing.
+
+VERCEL:
+
+Provide the correct Vercel configuration.
+
+Ensure direct route navigation works.
+
+Configure rewrites appropriately when necessary.
+
+Do not introduce unnecessary serverless functions.
+
+STATIC HOSTING:
+
+Keep the website compatible with static hosting wherever practical.
+
+Do not require a backend simply to display the portfolio.
+
+ENVIRONMENT VARIABLES:
+
+Provide .env.example if configuration is needed.
+
+Never expose private secrets.
+
+Do not hardcode private API keys.
+
+README:
+
+Write complete instructions covering:
+1. Project installation.
+2. Local development.
+3. Production build.
+4. Previewing the build.
+5. Adding projects.
+6. Adding images.
+7. Adding 3D models.
+8. Replacing studio branding.
+9. Configuring contact submissions.
+10. Deploying to Vercel.
+11. Deploying to Netlify.
+12. Troubleshooting common deployment problems.
+The final project must be easy to upload to GitHub and deploy.
+
+Do not claim a successful deployment unless one has actually been performed.
+
+19. TESTING AND FINAL QUALITY ASSURANCE
+Before completing the project, inspect the entire application.
+
+Perform the following checks:
+
+BUILD TESTS:
+- Install dependencies.
+- Run the production build.
+- Resolve build failures.
+- Check imports.
+- Check asset paths.
+- Check configuration files.
+FUNCTIONAL TESTS:
+- Test every navigation link.
+- Test every project card.
+- Test project detail routes.
+- Test category filters.
+- Test image galleries.
+- Test lightbox.
+- Test navigation overlays.
+- Test contact form validation.
+- Test interactive floor plans.
+- Test 3D controls.
+- Test fullscreen controls.
+- Test responsive navigation.
+RESPONSIVE TESTS:
+- Test mobile layouts.
+- Test tablets.
+- Test desktop layouts.
+- Test ultra-wide screens.
+- Check horizontal overflow.
+- Check text wrapping.
+- Check image positioning.
+PERFORMANCE TESTS:
+- Inspect production bundle size.
+- Check image sizes.
+- Check lazy loading.
+- Check unnecessary network requests.
+- Check 3D rendering performance.
+- Check animation performance.
+ACCESSIBILITY TESTS:
+- Keyboard navigation.
+- Focus visibility.
+- Image alt text.
+- Form labels.
+- Reduced motion.
+- Color contrast.
+DEPLOYMENT TESTS:
+- Verify production output.
+- Verify direct route loading.
+- Verify page refreshes.
+- Verify asset paths.
+- Verify deployment configuration.
+Fix all identified problems.
+
+Do not simply report problems without attempting to resolve them.
+
+Do not claim a test passed unless it was actually performed.
+
+20. FINAL ACCEPTANCE CRITERIA
+The project is complete only when:
+1. The entire website has been implemented.
+2. All required pages exist.
+3. All pages are visually consistent.
+4. The original studio logo is included.
+5. The favicon and browser icon are included and correctly referenced.
+6. All major navigation works.
+7. All project pages work.
+8. The portfolio filtering works.
+9. Galleries work.
+10. The floor-plan experience works.
+11. Three.js experiences work where implemented.
+12. GSAP animations work correctly.
+13. Mobile layouts are polished.
+14. Desktop layouts are polished.
+15. Reduced-motion support exists.
+16. Images are optimized.
+17. The website remains lightweight.
+18. Error handling is implemented.
+19. SEO foundations are included.
+20. Netlify configuration is included.
+21. Vercel configuration is included.
+22. Documentation is complete.
+23. Production build succeeds.
+24. No known critical errors remain.
+
+21. FINAL EXECUTION INSTRUCTION
+Now begin building the complete website.
+
+Do not stop at planning.
+
+Do not return only a wireframe.
+
+Do not provide only a design concept.
+
+Do not produce a homepage and call the assignment complete.
+
+Create the actual project files and implement the complete website.
+
+Work through the architecture, branding, page layouts, components, animations, 3D experiences, project data, responsive behavior and deployment configuration systematically.
+
+Make all reasonable creative and technical decisions independently.
+
+Use your strongest design and coding capabilities.
+
+Prioritize a polished and complete result over unnecessary complexity.
+
+If the environment supports terminal commands, execute them.
+
+If the environment supports browser previews, inspect the actual rendered website.
+
+If the environment supports file creation and editing, create and edit the real project files.
+
+If external imagery or models are unavailable, create appropriate original illustrative assets or clearly identified placeholders rather than leaving broken images.
+
+If a feature depends on an external service, implement a proper integration point and explain the required configuration.
+
+Do not fake working functionality.
+
+Do not silently omit requested pages.
+
+Do not leave the logo or favicon for later.
+
+Do not leave deployment configuration until the end.
+
+Build and test with production deployment in mind from the beginning.
+
+The final deliverable must be an original, exceptionally beautiful, lightweight, responsive, technically sound and deployment-ready architectural digital experience.
+
+Think like an award-winning architecture studio. Design like an exceptional digital art director. Engineer like a senior frontend team. Deliver like this is a real commercial project being handed over to a client.
+
+BUILD THE COMPLETE WEBSITE TO COMPLETION.
+
+
+
+
+
+5. My additional recommendations
+There are five things I would particularly insist on for this website.
+
+1. Make the homepage unforgettable.
+
+The first screen should immediately communicate the identity of the studio. Avoid conventional hero sections with a heading, paragraph and two buttons. Think architectural photography, dramatic typography, sculptural forms and an exceptionally composed layout.
+
+2. Genuine 3D, but selective.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+12
+
+
+
+
+
+
+Use Three.js for one or two genuinely impressive experiences rather than making every section 3D. This will improve performance considerably.
+
+3. Give every project its own identity.
+
+The project pages should feel like individual architectural publications, not repeated templates with different images.
+
+4. Treat branding as part of the deliverable.
+
+The studio logo, favicon, browser tab icon, typography and visual identity must all be completed from the beginning.
+
+5. Prioritize deployment reliability.
+
+A beautiful website that breaks when uploaded to Vercel is not a finished project. The production build, routes, assets, favicon, responsive layouts and external integrations must all be checked.
+6. Final recommended website structure
+I would aim for approximately eight main page types:
+Page	Purpose
+Home	Studio introduction and featured projects
+Projects	Complete portfolio
+Project Detail	Individual project storytelling
+Studio	About and philosophy
+Services	Architecture and design services
+3D Exploration	Interactive architectural models
+Drawings	Floor plans and technical documentation
+Contact	Project enquiries
+
+This is enough to create a substantial, professional architecture portfolio without unnecessarily inflating the website.
+
+One final design decision: I would make this a predominantly editorial, image-led website with a warm ivory/charcoal identity, rather than a typical dark futuristic technology website. The architecture itself should be the visual centerpiece.
